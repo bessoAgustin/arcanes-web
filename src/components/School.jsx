@@ -16,7 +16,7 @@ const School = () => {
                     Haz de tu vocación una profesión y fórmate con nosotros como entrenador/a en psicología canina.
                 </p>
                     <a
-                    href={`https://wa.me/${phone}?text=${encodeURIComponent('Hola Arcanes! Me gustaría formarme con vosotros!')}`}
+                    href={`https://wa.me/${phone}?text=${encodeURIComponent('Hola Arcanes! Me gustaría formarme con vosotros')}`}
                     target="_blank"
                     rel="noopener noreferrer"
                     className='btn btn-primary text-center'>

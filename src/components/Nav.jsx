@@ -25,7 +25,7 @@ const Nav = () => {
     return (
         <header className="bg-bg-main border-b-2 border-border" ref={myRef}>
             <div className="w-full flex justify-between items-center px-4 py-2 md:px-6 md:py-6 lg:px-10 lg:py-8">
-                <img src={logo} alt="Arcanes, entrenamiento y psicología canina" className="w-auto h-12" />
+                <a href="/"><img src={logo} alt="Arcanes, entrenamiento y psicología canina" className="w-auto h-12" /></a>
                 <div className='md:hidden text-accent-secondary' aria-label='menu toggle'><Hamburger toggled={menuOpen} toggle={setMenuOpen} aria-expanded={menuOpen} aria-controls='mobile-menu' /></div>
                 <nav className='hidden md:flex'>
                     <ul className="flex gap-4">

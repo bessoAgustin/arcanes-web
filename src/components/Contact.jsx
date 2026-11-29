@@ -53,7 +53,7 @@ const Contact = () => {
                 </p>
                 )}                
                 <div className='flex flex-col gap-2 text-center max-w-lg'>
-                    <p className="md:p-body md:text-lg">¿Prefieres consultar en persona?</p>
+                    <p className="md:p-body md:text-lg font-bold">¿Prefieres consultar en persona?</p>
                     <p className='md:p-body md:text-lg'>Visítanos en nuestro local, donde brindamos asesoramiento canino y en nuestra tienda ofrecemos artículos especializados, alimentación natural para tu perro y muchas sorpresas más.</p>
                     <p className='md:p-body md:text-lg'>¡Te va a encantar nuestra GUARIDA URBANA canina!</p>
                 </div>

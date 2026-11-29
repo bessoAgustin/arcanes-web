@@ -23,7 +23,7 @@ const MethodologyModal = ({ method, onClose }) => {
             <div className='modal-container gap-6'>
                 <img src={image} alt='' className='' />
                 <h2 className='heading-2' id='modal-title'>{title}</h2>
-                <p className='max-w-md mx-auto'>{description}</p>
+                <p className='max-w-md mx-auto lg:text-xl'>{description}</p>
                 <a className='btn btn-secondary' onClick={closeModal}>
                         Cerrar
                 </a>

@@ -11,7 +11,7 @@ const Footer = () => {
         <footer className="bg-text-main text-white p-6">
             <div className="flex flex-col w-full items-center gap-y-8 py-4 text-center">
                 <div className="flex flex-col items-center gap-6 lg:flex-row w-full justify-around">
-                    <img src={logo} alt="Logo Arcanes" className="w-fit h-10 md:h-11 lg:h-12 my-auto" />
+                    <a href="/"><img src={logo} alt="Logo Arcanes" className="w-fit h-10 md:h-11 lg:h-12 my-auto" /></a>
                     <div className="flex flex-col gap-y-6 items-start justify-start">
                         <div className="contact">
                             <img src={location} alt=''/>
