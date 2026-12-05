@@ -15,7 +15,7 @@ const Footer = () => {
                     <div className="flex flex-col gap-y-6 items-start justify-start">
                         <div className="contact">
                             <img src={location} alt=''/>
-                            <a href="https://maps.app.goo.gl/Np3TXD76vE79sNgU8" target="_blank" rel="noopener noreferrer" className="underline">Av. de la Plata, 111 - València (46006)</a>
+                            <a href="https://maps.app.goo.gl/Np3TXD76vE79sNgU8" target="_blank" rel="noopener noreferrer" className="underline text-start">Av. de la Plata, 111 - València (46006)</a>
                         </div>
                         <div className="contact">
                             <img src={phone} alt=''/>
