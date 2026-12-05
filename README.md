@@ -1,16 +1,65 @@
-# React + Vite
+# 🐾 Arcanes — Entrenamiento y Psicología Canina
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A mobile-first, responsive Single Page Application (SPA) designed and built for **Arcanes**, a canine training, behavior rehabilitation, and natural nutrition center in València, Spain.
 
-Currently, two official plugins are available:
+🔗 **Live Demo:** [arcanes.vercel.app](https://arcanes-ten.vercel.app/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+![Arcanes Desktop and Mobile Preview](./public/gif_preview.gif)
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 📖 Overview
 
-## Expanding the ESLint configuration
+Local service businesses rely heavily on mobile traffic and fast, frictionless contact channels. This project replaces static brochure-style pages with an approachable, responsive web experience that guides dog owners through Arcanes' methodology, services, store, and direct contact options (form, phone, WhatsApp, and Google Maps).
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## ✨ Key Features & Technical Highlights
+
+- **Mobile-First Responsive Architecture:** Built from mobile viewports (`375px`) up to desktop (`1024px+`) using Tailwind CSS utility patterns and fluid spacing.
+- **Adaptive Methodology Carousel:** Native CSS `scroll-snap` horizontal carousel on mobile (`85%` card peek) that transitions smoothly into multi-column grids on tablet (`md:`) and desktop (`lg:`) with zero heavy carousel dependencies.
+- **Controlled Contact Form & Async State Machine:** Unified `useState` form management with explicit `idle`, `submitting`, `sent`, and `error` states, native HTML5 validation, accessible live regions (`role="status"` / `role="alert"`), and instant phone/WhatsApp fallbacks.
+- **Cross-Device Color Consistency:** Configured `color-scheme: light only` across HTML metadata and CSS root rules to prevent mobile browsers from force-inverting the brand palette in OS dark mode.
+- **Direct Local Conversion Channels:** Integrated click-to-call (`tel:`), WhatsApp quick links, embedded interactive Google Maps, and clear business hours.
+
+---
+
+## 🛠️ Tech Stack
+
+- **Frontend:** React, Vite
+- **Styling:** Tailwind CSS (Mobile-first)
+- **Form Delivery:** Web3Forms / Formspree
+- **Deployment:** Vercel
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+- Node.js (v18+ recommended)
+- npm
+
+### Installation
+
+1. **Clone the repository**
+   ```bash
+   git clone [https://github.com/your-username/arcanes-web.git](https://github.com/your-username/arcanes-web.git)
+   cd arcanes-web
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
+3. **Run the development server**
+   ```bash
+   npm run dev
+   ```
+   To preview on a mobile device over the same Wi-Fi network:
+   ```bash
+    npm run dev -- --host
+    ```
+
+## 🌱 Future Improvements
+
+- **Tienda Section (Natural Nutrition & Toys):** Add a dedicated *Tienda* section to showcase Arcanes' specialized canine nutrition products, toys, and store offerings.
+- **Serverless Form Backend (`/api/contact`):** Migrate from the third-party form endpoint to a Vercel Serverless Function (e.g., using Resend) for server-side validation, custom email formatting, and tighter control over submission handling.
+- **Mobile CTA & Conversion Refinements:** Re-evaluate adding a quick-action WhatsApp or click-to-call shortcut once real mobile visitor behavior is observed.
